@@ -15,7 +15,8 @@ This project analyzes global video game sales using Excel and Tableau.
 
 ## Dashboard Preview
 
-<img width="1440" height="1410" alt="vgsales_Dashboard" src="https://github.com/user-attachments/assets/f76594b7-8384-4012-9e9a-159a6f4a0afd" />
+<img width="1470" height="956" alt="vg_dashboard" src="https://github.com/user-attachments/assets/2429a5fb-0cc6-483e-8d88-6eb82a482a51" />
+
 
 
 ## Files Included
